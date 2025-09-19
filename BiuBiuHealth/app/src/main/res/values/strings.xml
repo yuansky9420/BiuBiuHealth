@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Biubiu健康</string>
+    <string name="app_logo_intro">logo_inst</string>
+    <string name="app_bottom_label1">BMI计算</string>
+    <string name="app_bottom_label2">历史记录</string>
+    <string name="app_bottom_label3">用户设置</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

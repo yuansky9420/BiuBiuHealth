@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS android;
+
+USE android;
+
+CREATE TABLE IF NOT EXISTS user(
+    `user_id` INT PRIMARY KEY AUTO_INCREMENT,
+    `username` VARCHAR(32) NOT NULL,
+    `password` VARCHAR(64) NOT NULL
+);

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/contentMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    
+    <FrameLayout
+        android:id="@+id/mainElmView"
+        android:layout_width="match_parent"
+        android:layout_above="@id/mainBottomNav"
+        android:layout_height="match_parent">
+
+    </FrameLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/mainBottomNav"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:itemBackground="@color/primaryBackground"
+        app:itemTextColor="@color/color_bottom_nav_selector"
+        app:itemIconTint="@color/color_bottom_nav_selector"
+        app:itemActiveIndicatorStyle="@style/CustomBottomNavActiveIndicator"
+        app:menu="@menu/navigation"
+        app:labelVisibilityMode="auto">
+
+    </com.google.android.material.bottomnavigation.BottomNavigationView>
+
+</RelativeLayout>
